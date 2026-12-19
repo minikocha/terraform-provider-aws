@@ -10,6 +10,7 @@ application_id,ApplicationID
 apply_immediately,ApplyImmediately
 arn,ARN
 arns,ARNs
+associate_public_ip_address,AssociatePublicIpAddress
 association_id,AssociationID
 attributes,Attributes
 auto_minor_version_upgrade,AutoMinorVersionUpgrade

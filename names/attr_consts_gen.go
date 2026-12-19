@@ -19,6 +19,7 @@ const (
 	AttrAllowMajorVersionUpgrade   = "allow_major_version_upgrade"
 	AttrApplicationID              = "application_id"
 	AttrApplyImmediately           = "apply_immediately"
+	AttrAssociatePublicIpAddress   = "associate_public_ip_address"
 	AttrAssociationID              = "association_id"
 	AttrAttributes                 = "attributes"
 	AttrAutoMinorVersionUpgrade    = "auto_minor_version_upgrade"

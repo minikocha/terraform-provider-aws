@@ -31,6 +31,7 @@ func ConstOrQuote(constant string) string {
 		"allow_major_version_upgrade":   "AttrAllowMajorVersionUpgrade",
 		"application_id":                "AttrApplicationID",
 		"apply_immediately":             "AttrApplyImmediately",
+		"associate_public_ip_address":   "AttrAssociatePublicIpAddress",
 		"association_id":                "AttrAssociationID",
 		"attributes":                    "AttrAttributes",
 		"auto_minor_version_upgrade":    "AttrAutoMinorVersionUpgrade",

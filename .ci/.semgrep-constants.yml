@@ -238,6 +238,24 @@ rules:
     options:
       constant_propagation: false
 
+  - id: literal-associate_public_ip_address-string-constant
+    languages: [go]
+    message: Use the constant `names.AttrAssociatePublicIpAddress` for the string literal "associate_public_ip_address"
+    paths:
+      include:
+        - "/internal/service/**/*.go"
+    patterns:
+      - pattern: '"associate_public_ip_address"'
+      - pattern-not-regex: '"associate_public_ip_address":\s+test\w+,'
+      - pattern-not-inside: 'config.Variables{ ... }'
+      - pattern-not-inside: 'packageName = ...'
+      - pattern-not-inside: 'provider.ConflictingEndpointsWarningDiag(...)'
+      - pattern-not-inside: 'const $X = ...'
+    severity: ERROR
+    fix: "names.AttrAssociatePublicIpAddress"
+    options:
+      constant_propagation: false
+
   - id: literal-association_id-string-constant
     languages: [go]
     message: Use the constant `names.AttrAssociationID` for the string literal "association_id"
